@@ -12,7 +12,6 @@ export type AudiozinasWork = {
   coverWidth: number;
   coverHeight: number;
   coverAlt: string;
-  blackCover?: boolean;
   gifWidth: number;
   gifPaddingTop?: number;
   gifBell?: boolean;
@@ -180,12 +179,11 @@ export const audiozinasWorks: AudiozinasWork[] = [
     duration: "3:20",
     durationIso: "PT3M20S",
     seconds: 200,
-    cover: "/audiozinas/protarpiais.jpg",
-    coverWidth: 500,
-    coverHeight: 500,
+    cover: "/audiozinas/protarpiais.gif",
+    coverWidth: 400,
+    coverHeight: 385,
     coverAlt: "Juodai baltas koliažas: ranka ir ore kybotis rutulys.",
     gifWidth: 100,
-    blackCover: true,
     soundcloudUrl:
       "https://soundcloud.com/audiovizualinespoezijosfestivalis/tarp-audiozinas-garso-koliazas-protarpiais",
     soundcloudTrackId: "224195982",

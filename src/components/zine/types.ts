@@ -8,7 +8,6 @@ export type ZineWork = {
   coverWidth: number;
   coverHeight: number;
   coverAlt: string;
-  blackCover?: boolean;
   gifWidth: number;
   gifPaddingTop?: number;
   gifBell?: boolean;

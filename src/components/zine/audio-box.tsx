@@ -76,7 +76,7 @@ export function AudioBox({ work, active, eager, labels, onActivate, onFinish }: 
           className="group relative block w-full cursor-pointer text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-4"
         >
           <div
-            className={cn("relative mx-auto", work.gifBell && "-ml-[15%] lg:ml-0")}
+            className={cn("relative mx-auto max-w-full", work.gifBell && "-ml-[15%] lg:ml-0")}
             style={{
               width: `${work.gifWidth}%`,
               paddingTop: work.gifPaddingTop ? `${work.gifPaddingTop}%` : undefined,

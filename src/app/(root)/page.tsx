@@ -36,7 +36,6 @@ export default async function HomePage() {
     coverWidth: work.coverWidth,
     coverHeight: work.coverHeight,
     coverAlt: work.coverAlt,
-    blackCover: work.blackCover,
     gifWidth: work.gifWidth,
     gifPaddingTop: work.gifPaddingTop,
     gifBell: work.gifBell,
