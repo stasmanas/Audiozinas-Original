@@ -119,3 +119,17 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+:root {
+  --title-h: 96px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --title-h: 140px;
+  }
+}
+
+.zine-copy {
+  font-family: Arial, Helvetica, sans-serif;
+}

@@ -28,9 +28,20 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <head>
         <EnterPreviewInstrumentation lang={lang} />
         <GoogleAnalyticsHead />
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-TKLWKMXS"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
       </head>
       <body className={`${fontVariables} flex min-h-screen flex-col bg-background font-sans text-foreground antialiased`}>
-        <SiteLayout lang={lang}>{children}</SiteLayout>
+        <SiteLayout>{children}</SiteLayout>
         <EnterAnalytics />
         <GoogleAnalytics lang={lang} />
       </body>

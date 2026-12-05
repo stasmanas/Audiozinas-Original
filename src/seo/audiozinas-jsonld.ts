@@ -3,7 +3,7 @@
 // link to.
 
 import { resolveContext } from "./config.ts";
-import { absoluteUrl, localizedPath } from "./resolve.ts";
+import { localizedPath } from "./resolve.ts";
 import type { ResolveContext } from "./types.ts";
 import type { AudiozinasWork } from "../lib/audiozinas.ts";
 import { audiozinasWorks } from "../lib/audiozinas.ts";
@@ -41,29 +41,5 @@ export function audiozinasCollectionJsonLd(lang: string): AudiozinasJsonLd | nul
       inLanguage: lang,
       ...(creatorJson(work) ? { creator: creatorJson(work) } : {}),
     })),
-  };
-}
-
-export function audiozinasWorkJsonLd(work: AudiozinasWork, lang: string): AudiozinasJsonLd | null {
-  const ctx = resolveContext();
-  const url = workUrl(ctx, lang, work);
-  if (!ctx.origin || !url) return null;
-  const image = absoluteUrl(work.cover, ctx.origin);
-  return {
-    "@context": "https://schema.org",
-    "@type": "AudioObject",
-    name: work.pageTitle,
-    description: work.description.replace(/\s+/g, " ").trim(),
-    url,
-    sameAs: work.soundcloudUrl,
-    duration: work.durationIso,
-    inLanguage: lang,
-    ...(image ? { image } : {}),
-    ...(creatorJson(work) ? { creator: creatorJson(work) } : {}),
-    isPartOf: {
-      "@type": "CollectionPage",
-      name: "TARP audiozinas",
-      url: `${ctx.origin}${localizedPath(lang, "/", ctx)}`,
-    },
   };
 }

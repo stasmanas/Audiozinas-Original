@@ -42,10 +42,12 @@
   "footer.note": "Garso įrašai transliuojami per SoundCloud.",
   "seo.home.title": "TARP audiozinas",
   "seo.home.description": "Audiozinas – tai zinas, pakviestas būti garsu. Aštuoni garso kūriniai iš TARP audiovizualinės poezijos festivalio: poezija, audiokomiksai, garso koliažai ir interviu.",
-  "seo.kureinys.title": "Kūrinys",
-  "seo.kureinys.description": "TARP audiozino garso kūrinys.",
-  "seo.apie.title": "Apie audioziną",
-  "seo.apie.description": "Audiozino idėja, redaktoriai, dizainas ir kūrėjai.",
   "notFound.title": "Puslapis nerastas",
-  "notFound.actions.backHome": "Grįžti į pradžią"
+  "notFound.actions.backHome": "Grįžti į pradžią",
+  "zine.skip": "Pereiti prie kūrinių",
+  "zine.works": "Kūriniai",
+  "zine.info": "Apie audioziną",
+  "zine.close": "Uždaryti informaciją",
+  "zine.backToIllustration": "Grįžti į iliustraciją",
+  "zine.playerError": "SoundCloud grotuvas neįsikėlė. Įrašą galite paleisti grotuve."
 }

@@ -13,6 +13,9 @@ export type AudiozinasWork = {
   coverHeight: number;
   coverAlt: string;
   blackCover?: boolean;
+  gifWidth: number;
+  gifPaddingTop?: number;
+  gifBell?: boolean;
   soundcloudUrl: string;
   soundcloudTrackId: string;
   description: string;
@@ -35,6 +38,7 @@ export const audiozinasWorks: AudiozinasWork[] = [
     coverWidth: 400,
     coverHeight: 568,
     coverAlt: "Juodai baltas koliažas: plytų krūva, juodas paukštis ir plaktukas.",
+    gifWidth: 86,
     soundcloudUrl: "https://soundcloud.com/audiovizualinespoezijosfestivalis/tarp-audiozinas-rosen-mixas",
     soundcloudTrackId: "224259749",
     description:
@@ -57,6 +61,8 @@ export const audiozinasWorks: AudiozinasWork[] = [
     coverWidth: 400,
     coverHeight: 600,
     coverAlt: "Juodai baltas koliažas: akis ir smeigtukas.",
+    gifWidth: 70,
+    gifPaddingTop: 15,
     soundcloudUrl:
       "https://soundcloud.com/audiovizualinespoezijosfestivalis/tarp-audiozinas-daktarai-zygimantas-kudirka-ir-adas-gecevicius",
     soundcloudTrackId: "224200790",
@@ -80,6 +86,9 @@ export const audiozinasWorks: AudiozinasWork[] = [
     coverWidth: 500,
     coverHeight: 411,
     coverAlt: "Juodai baltas koliažas: varpas.",
+    gifWidth: 127,
+    gifPaddingTop: 20,
+    gifBell: true,
     soundcloudUrl:
       "https://soundcloud.com/audiovizualinespoezijosfestivalis/tarp-audiozinaspoezija",
     soundcloudTrackId: "224192430",
@@ -103,6 +112,7 @@ export const audiozinasWorks: AudiozinasWork[] = [
     coverWidth: 400,
     coverHeight: 600,
     coverAlt: "Juodai baltas koliažas: metalinis kibiras.",
+    gifWidth: 82,
     soundcloudUrl:
       "https://soundcloud.com/audiovizualinespoezijosfestivalis/tarp-audiozinas-130907-150825-autorius",
     soundcloudTrackId: "224199859",
@@ -125,6 +135,8 @@ export const audiozinasWorks: AudiozinasWork[] = [
     coverWidth: 400,
     coverHeight: 385,
     coverAlt: "Juodai baltas koliažas: šachmatų žirgas.",
+    gifWidth: 110,
+    gifPaddingTop: 5,
     soundcloudUrl:
       "https://soundcloud.com/audiovizualinespoezijosfestivalis/tarp-audiozinas-audiokomiksas-pagoniskoji-komedija",
     soundcloudTrackId: "224193697",
@@ -148,6 +160,7 @@ export const audiozinasWorks: AudiozinasWork[] = [
     coverWidth: 400,
     coverHeight: 600,
     coverAlt: "Juodai baltas koliažas: dešros ir žirklės.",
+    gifWidth: 72,
     soundcloudUrl:
       "https://soundcloud.com/audiovizualinespoezijosfestivalis/tarp-audiozinas-audiokomiksas-dominykas-digimas-ir-edmundas-seilius",
     soundcloudTrackId: "224198312",
@@ -171,6 +184,7 @@ export const audiozinasWorks: AudiozinasWork[] = [
     coverWidth: 500,
     coverHeight: 500,
     coverAlt: "Juodai baltas koliažas: ranka ir ore kybotis rutulys.",
+    gifWidth: 100,
     blackCover: true,
     soundcloudUrl:
       "https://soundcloud.com/audiovizualinespoezijosfestivalis/tarp-audiozinas-garso-koliazas-protarpiais",
@@ -195,6 +209,7 @@ export const audiozinasWorks: AudiozinasWork[] = [
     coverWidth: 400,
     coverHeight: 460,
     coverAlt: "Juodai baltas koliažas: mąstytojo skulptūra ant unitazo.",
+    gifWidth: 100,
     soundcloudUrl:
       "https://soundcloud.com/audiovizualinespoezijosfestivalis/tarp-audiozinas-interviu-su-alessandro-bosetti",
     soundcloudTrackId: "224200364",
