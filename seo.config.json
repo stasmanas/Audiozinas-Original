@@ -1,13 +1,14 @@
 {
   "schema_version": 1,
   "site": {
-    "name": "Your App Name",
-    "default_title": "Your App Name",
-    "title_template": "%s | Your App Name",
-    "description": "Make any App yours with ease.",
-    "default_social_image": "https://coding-assets.oss-ap-southeast-1.aliyuncs.com/og-image.jpg",
+    "name": "TARP audiozinas",
+    "default_title": "TARP audiozinas",
+    "title_template": "%s — TARP audiozinas",
+    "description": "Audiozinas – tai zinas, pakviestas būti garsu. Aštuoni garso kūriniai iš TARP audiovizualinės poezijos festivalio.",
+    "default_social_image": "/audiozinas/og.jpg",
     "default_social_image_size": { "width": 1200, "height": 630 },
-    "logo": "/favicon.ico"
+    "logo": "/audiozinas/logo.png",
+    "same_as": ["https://soundcloud.com/audiovizualinespoezijosfestivalis"]
   },
   "indexing": "index",
   "ai": {

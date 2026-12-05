@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "fallbackLng": "en",
+  "fallbackLng": "lt",
   "defaultLocaleAtRoot": true,
   "languages": [
     {
-      "code": "en",
-      "label": "English",
-      "detect": ["en"],
+      "code": "lt",
+      "label": "Lietuvių",
+      "detect": ["lt"],
       "dir": "ltr"
     }
   ]
