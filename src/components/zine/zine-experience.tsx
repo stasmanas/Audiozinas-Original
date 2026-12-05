@@ -123,13 +123,13 @@ export function ZineExperience({ works, manifesto, credits, labels }: ZineExperi
         </div>
       </header>
 
-      <div className="min-h-dvh overflow-x-clip bg-white pt-[var(--title-h)]">
+      <div className="min-h-dvh overflow-x-clip bg-white pt-[var(--title-h)] lg:h-dvh lg:min-h-0 lg:overflow-hidden">
         <h1 className="sr-only">{labels.appName}</h1>
         <section aria-labelledby="zine-works-title">
           <h2 id="zine-works-title" className="sr-only">
             {labels.works}
           </h2>
-          <ul id="kureniai" className="grid grid-cols-2 lg:grid-cols-4">
+          <ul id="kureniai" className="grid grid-cols-2 lg:h-[calc(100dvh-var(--title-h))] lg:grid-cols-4 lg:grid-rows-2">
             {works.map((work, index) => (
               <AudioBox
                 key={work.slug}

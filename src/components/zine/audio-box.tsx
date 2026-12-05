@@ -63,8 +63,8 @@ export function AudioBox({ work, active, eager, labels, onActivate, onFinish }: 
   }, [active, onFinish]);
 
   return (
-    <li className="m-4 min-w-0 md:m-5">
-      <div className="relative">
+    <li className="m-4 min-w-0 md:m-5 lg:min-h-0">
+      <div className="relative lg:h-full">
         <button
           type="button"
           disabled={active}
@@ -73,10 +73,10 @@ export function AudioBox({ work, active, eager, labels, onActivate, onFinish }: 
             onActivate(work.slug);
           }}
           aria-label={`${labels.listen}: ${work.title} — ${work.author}`}
-          className="group relative block w-full cursor-pointer text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-4"
+          className="group relative block w-full cursor-pointer text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-4 lg:h-full"
         >
           <div
-            className={cn("relative mx-auto max-w-full", work.gifBell && "-ml-[15%] lg:ml-0")}
+            className={cn("relative mx-auto max-w-full", work.gifBell && "-ml-[15%] lg:ml-0", "lg:flex lg:h-full lg:w-full lg:items-center lg:justify-center lg:!pt-0")}
             style={{
               width: `${work.gifWidth}%`,
               paddingTop: work.gifPaddingTop ? `${work.gifPaddingTop}%` : undefined,
@@ -90,7 +90,7 @@ export function AudioBox({ work, active, eager, labels, onActivate, onFinish }: 
               loading={eager ? "eager" : "lazy"}
               sizes="(min-width: 1024px) 25vw, 50vw"
               className={cn(
-                "h-auto w-full transition-opacity duration-200",
+                "h-auto w-full transition-opacity duration-200 lg:h-full lg:w-full lg:object-contain",
                 active && "opacity-0",
               )}
             />
